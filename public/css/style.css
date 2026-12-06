@@ -1,0 +1,206 @@
+body {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    flex: 1;
+}
+
+/* Header Styling / NavBar */
+.navbar {
+    height: 5rem;
+    background-color: white;
+}
+
+.fa-compass {
+    color: #fe424d;
+    font-size: 2rem;
+}
+
+.nav-link {
+    color: #222222;
+}
+
+.container-fluid {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* Footer Styling */
+.f-info {
+    min-height: 8rem;
+    padding: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    gap: 1rem;
+    background-color: #ebebeb;
+}
+
+.f-info-links a {
+    text-decoration: none;
+    color: #222222;
+}
+
+.f-info-links a:hover {
+    text-decoration: underline;
+}
+
+.f-info-links,
+.f-info-socials,
+.f-info-brand {
+    width: 100%;
+}
+
+.f-info-socials i {
+    margin-right: 1rem;
+    font-size: 1.2rem;
+}
+
+/* Cards & Listings */
+.listing-card {
+    border: none;
+    margin-bottom: 2rem;
+}
+
+.card-img-top {
+    border-radius: 1rem;
+    width: 100%;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 0;
+}
+
+.card-text p {
+    font-weight: 400;
+}
+
+.listing-link {
+    text-decoration: none;
+}
+
+.card-img-overlay {
+    opacity: 0;
+}
+
+.card-img-overlay:hover {
+    opacity: 0.2;
+    background-color: white;
+}
+
+/* Forms & Actions */
+.form-new {
+    display: flex;
+}
+
+.form-show,
+.form-edit,
+.form-show-heading {
+    text-align: center;
+}
+
+.form-show-img {
+    height: 40vh;
+}
+
+.form-show-btns {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.add-btn,
+.add-btn:hover,
+.edit-btn,
+.edit-btn:hover,
+.show-btn,
+.show-btn:hover,
+.form-user-btn,
+.search-btn,
+.search-btn:hover {
+    background-color: #fe424d;
+}
+
+.add-btn,
+.edit-btn,
+.show-btn,
+.form-user-btn {
+    border: none;
+}
+
+/* Map & Search */
+#map {
+    height: 20rem;
+    width: 100%;
+}
+
+.search-btn,
+.search-inp {
+    border-radius: 25px;
+}
+
+.search-btn,
+.search-btn:hover {
+    color: white;
+}
+
+.search-btn {
+    padding: 0 1rem;
+}
+
+.search-btn i {
+    display: inline;
+    margin-right: 0.5rem;
+}
+
+.search-inp {
+    padding: 0.5rem 3rem;
+    font-size: 0.8rem;
+}
+
+/* Filters */
+#filters,
+.filter {
+    margin-top: 1rem;
+}
+
+#filters {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.filter {
+    text-align: center;
+    margin-right: 2rem;
+    opacity: 0.7;
+}
+
+.filter:hover {
+    opacity: 1;
+    cursor: pointer;
+}
+
+.filter p {
+    font-size: 0.8rem;
+}
+
+.tax-info {
+    display: none;
+}
+
+.tax-toggle {
+    border: 1px solid black;
+    border-radius: 1rem;
+    height: 2.5rem;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+}
